@@ -1,0 +1,186 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+/* 🌟 Reset and base styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #74b9ff 0%, #a29bfe 100%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* 🌈 Container styling */
+.container {
+  width: 100%;
+  max-width: 480px;
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 20px;
+  box-shadow: 0 10px 35px rgba(0, 0, 0, 0.2);
+  padding: 2rem 1.5rem;
+  color: #1e293b;
+  animation: fadeIn 0.6s ease-out;
+}
+
+/* 🌟 Heading */
+.heading {
+  text-align: center;
+  margin-bottom: 1.2rem;
+}
+
+.text {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #ffffff;
+  letter-spacing: 1px;
+}
+
+.underline {
+  width: 100px;
+  height: 6px;
+  margin: 10px auto 0;
+  border-radius: 10px;
+  background: linear-gradient(90deg, #00d2ff 0%, #3a47d5 100%);
+}
+
+/* 🧩 Input fields */
+.inputs {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.input {
+  background: rgba(255, 255, 255, 0.25);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  padding: 0.6rem 1rem;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  transition: all 0.3s ease;
+}
+
+.input input {
+  flex: 1;
+  border: none;
+  background: transparent;
+  font-size: 1rem;
+  color: #fff;
+  outline: none;
+}
+
+.input input::placeholder {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.input:hover,
+.input:focus-within {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(255, 255, 255, 0.15);
+}
+
+/* 🚀 Submit buttons */
+.submit-container {
+  display: flex;
+  gap: 1rem;
+  margin-top: 1.8rem;
+}
+
+.submit {
+  flex: 1;
+  padding: 0.7rem 0;
+  border-radius: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  text-align: center;
+  transition: all 0.25s ease;
+}
+
+/* alias for possible misspelling in markup */
+.submt {
+  flex: 1;
+  padding: 0.7rem 0;
+  border-radius: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  text-align: center;
+  transition: all 0.25s ease;
+}
+
+/* Sign Up Button */
+.submit:first-child {
+  background: linear-gradient(90deg, #4facfe 0%, #00f2fe 100%);
+  color: white;
+  border: none;
+  box-shadow: 0 5px 18px rgba(79, 172, 254, 0.3);
+}
+
+/* Login Button */
+.submit:last-child {
+  background: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  color: #fff;
+}
+
+.submit:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* muted / grey modifier used in App.jsx to dim one of the buttons */
+.submit.grey,
+.submt.grey {
+  background: rgba(255, 255, 255, 0.08); /* subtle muted fill */
+  color: rgba(255, 255, 255, 0.8);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  box-shadow: none;
+  transform: none;
+  opacity: 0.92;
+}
+
+.submit.grey:hover,
+.submt.grey:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+}
+
+/* 📱 Responsive */
+@media (max-width: 500px) {
+  .container {
+    padding: 1.2rem;
+  }
+
+  .text {
+    font-size: 1.4rem;
+  }
+
+  .submit-container {
+    flex-direction: column;
+  }
+}
+
+/* ✨ Animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.submit .unique {
+  padding-left: 2px;
+  padding-right: 2px;
+}
